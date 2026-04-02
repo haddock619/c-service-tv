@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: black;
+  color: gold;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  border-bottom: 1px solid gold;
+}
+
+.live {
+  color: red;
+  font-weight: bold;
+}
+
+.player-container {
+  margin: 20px;
+}
+
+video {
+  width: 90%;
+  max-width: 900px;
+  border: 3px solid gold;
+  border-radius: 12px;
+}
+
+.channels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px;
+}
+
+.channel-btn {
+  background: gold;
+  color: black;
+  border: none;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.channel-btn:hover {
+  background: orange;
+}
